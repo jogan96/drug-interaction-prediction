@@ -1,0 +1,7 @@
+split,model,n_train,n_test,macro_f1,micro_f1,accuracy,mean_confidence,ece,overconfidence,top_decile_lift,top_decile_accuracy
+random_pair,majority,16000,4000,0.0105,0.117,0.117,1.0,0.883,0.883,1.0,0.117
+random_pair,logreg,16000,4000,0.303,0.322,0.322,0.425,0.1048,0.103,1.685,0.5425
+cold_single,majority,12877,6378,0.0107,0.1199,0.1199,1.0,0.8801,0.8801,1.0,0.1199
+cold_single,logreg,12877,6378,0.2015,0.2187,0.2187,0.445,0.2263,0.2263,1.498,0.3276
+cold_both,majority,12877,745,0.0112,0.1262,0.1262,1.0,0.8738,0.8738,1.0,0.1262
+cold_both,logreg,12877,745,0.0607,0.0953,0.0953,0.4426,0.3473,0.3473,1.539,0.1467
