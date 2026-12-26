@@ -78,7 +78,8 @@ if __name__ == "__main__":
     os.makedirs("results", exist_ok=True)
 
     df = pd.read_csv("data/fixture.csv")
-    drugs = fixture.build_drugs()
+    drugs = dict(zip(df.Drug1_ID, df.Drug1))
+    drugs.update(zip(df.Drug2_ID, df.Drug2))
     f = features.Featuriser(n_bits=512).fit(drugs)
 
     import sys
