@@ -46,6 +46,10 @@ it is right a third of the time and when it is right a tenth of the time.
 against a majority baseline of 0.130. Restricting to the predictions it is
 most confident about does not rescue it: those score 0.124, still below the
 baseline.
+![Reliability diagram](results/reliability_seed0.png)
+
+*Stated confidence against how often the model was actually right. The dashed line is perfect calibration; below it means overconfident. On `random_pair` the curve climbs, so confidence is informative. On `cold_both` it is flat around 0.1 whatever the model claims.*
+
 ## Why it matters
 
 DDI models are deployed as prescribing alerts. Because clinicians ignore
